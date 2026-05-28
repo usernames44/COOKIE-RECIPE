@@ -1,0 +1,44 @@
+h2 {
+  color: blue;
+}
+
+h3 {
+  color: blue;
+}
+
+h4 {
+  color: floralwhite;
+}
+
+h5 {
+  color: floralwhite;
+}
+
+  body {
+  font-family: 'Times New Roman', serif;
+}
+
+.layout {
+  width: 100%;
+
+  display: flex;
+  gap: 16px;
+}
+
+.grow1 { flex-grow: 1; }
+
+
+
+
+
+div.c {
+  text-align: right;
+} 
+
+
+
+
+
+body {
+  background-color: floralwhite;
+}
